@@ -1,0 +1,21 @@
+
+# Core
+torch>=2.2.0
+torchvision>=0.17.0
+numpy>=1.26.0
+pillow>=10.0.0
+opencv-python>=4.8.0.76
+scikit-learn>=1.4.0
+
+# Audio (optional Voice PAD)
+librosa>=0.10.1
+soundfile>=0.12.1
+
+# API
+fastapi>=0.111.0
+uvicorn[standard]>=0.30.0
+pydantic>=2.6.1
+
+# Export
+onnx>=1.15.0
+onnxruntime>=1.17.0

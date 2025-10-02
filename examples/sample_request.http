@@ -1,0 +1,8 @@
+
+### Health
+GET http://localhost:8000/health
+
+### Face prediction
+POST http://localhost:8000/predict/face
+Content-Type: multipart/form-data
+# Use your HTTP client to attach a file field named 'file'
